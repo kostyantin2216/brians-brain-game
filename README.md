@@ -68,10 +68,10 @@ The application provides a comprehensive CLI interface with the following comman
 init 20 15
 
 # Load a pattern from file
-load patterns/oscillator.txt
+load ./patterns/oscillator.txt
 
 # Export current board to file
-export saved/my-pattern.txt
+export ./saved/my-pattern.txt
 
 # Run simulation for 50 generations with 500ms delay
 run 50 500
